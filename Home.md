@@ -31,10 +31,10 @@
 **Solution:-** 
 
 
-***
-`for (i = 0; i < arr.length; i++) {
+***for (i = 0; i < arr.length; i++) {
     console.log(arr[i]);
-}`
+}
+
 
  Q.4 How will you access all elements of the following object using loops?
 
