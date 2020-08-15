@@ -44,6 +44,9 @@
 
 **Solution:-**
 
-``
+`
+for (let property in obj) {
+    console.log(`${property}: ${obj[property]}`);
+}`
 
-how are you?
+
