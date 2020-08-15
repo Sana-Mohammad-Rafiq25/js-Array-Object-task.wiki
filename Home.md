@@ -19,3 +19,22 @@ Welcome to the js-Array-Object-task wiki!#
 **Solution:-**
 
 `console.log(obj.degree)`
+
+
+
+## How will you access all elements of the following array using loops?
+
+## let arr = [1, 2, 3, 4, 5, 6, 7]
+
+**Solution:-** 
+
+``
+
+
+## How will you access all elements of the following object using loops?
+
+###  let obj = { name: "Maimoona", degree: "MBBS", age: 25 }
+
+**Solution:-**
+
+``
