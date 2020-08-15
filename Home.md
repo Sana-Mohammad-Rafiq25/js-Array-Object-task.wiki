@@ -8,6 +8,8 @@
 
 **Solution:-**
 
+
+***
 `console.log(arr[2]);`
 
 
@@ -28,6 +30,8 @@
 
 **Solution:-** 
 
+
+***
 `for (i = 0; i < arr.length; i++) {
     console.log(arr[i]);
 }`
