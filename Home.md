@@ -1,10 +1,10 @@
 Welcome to the js-Array-Object-task wiki!# 
-# Access Methods
+# # Access Methods
 
 
-##  How will you access the third position of the following array?
+## Q1. How will you access the third position of the following array?
 
-### Q1. let arr = [5, 10, 15]
+### let arr = [5, 10, 15]
 
 **Solution:-**
 
@@ -12,7 +12,7 @@ Welcome to the js-Array-Object-task wiki!#
 
 
 
-## How will you access the second element, degree from the following object?
+## Q.2 How will you access the second element, degree from the following object?
 
 ###  let obj = { name: "Maimoona", degree: "MBBS" }
 
@@ -22,9 +22,9 @@ Welcome to the js-Array-Object-task wiki!#
 
 
 
-## How will you access all elements of the following array using loops?
+## Q.3 How will you access all elements of the following array using loops?
 
-## let arr = [1, 2, 3, 4, 5, 6, 7]
+###  let arr = [1, 2, 3, 4, 5, 6, 7]
 
 **Solution:-** 
 
@@ -33,7 +33,7 @@ Welcome to the js-Array-Object-task wiki!#
 }`
 
 
-## How will you access all elements of the following object using loops?
+## Q.4 How will you access all elements of the following object using loops?
 
 ###  let obj = { name: "Maimoona", degree: "MBBS", age: 25 }
 
