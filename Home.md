@@ -6,5 +6,6 @@ Welcome to the js-Array-Object-task wiki!#
 
 ### Q1. let arr = [5, 10, 15]
 
+**Solution:-**
 
 `console.log(arr[2]);`
