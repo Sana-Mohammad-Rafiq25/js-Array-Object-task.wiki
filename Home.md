@@ -4,7 +4,7 @@
 
  Q1. How will you access the third position of the following array?
 
- let arr = [5, 10, 15]
+ ### let arr = [5, 10, 15]
 
 **Solution:-**
 
@@ -18,7 +18,7 @@
 
  Q.2 How will you access the second element, degree from the following object?
 
-  let obj = { name: "Maimoona", degree: "MBBS" }
+  ### let obj = { name: "Maimoona", degree: "MBBS" }
 
 **Solution:-**
 
@@ -33,9 +33,9 @@
 **Solution:-** 
 
 
-***for (i = 0; i < arr.length; i++) {
+`for (i = 0; i < arr.length; i++) {
     console.log(arr[i]);
-}
+}`
 
 
  Q.4 How will you access all elements of the following object using loops?
