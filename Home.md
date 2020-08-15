@@ -28,7 +28,9 @@ Welcome to the js-Array-Object-task wiki!#
 
 **Solution:-** 
 
-``
+`for (i = 0; i < arr.length; i++) {
+    console.log(arr[i]);
+}`
 
 
 ## How will you access all elements of the following object using loops?
