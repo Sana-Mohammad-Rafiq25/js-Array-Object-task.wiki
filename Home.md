@@ -1,5 +1,5 @@
 Welcome to the js-Array-Object-task wiki!# 
-# # Access Methods
+## Access Methods
 
 
 ## Q1. How will you access the third position of the following array?
