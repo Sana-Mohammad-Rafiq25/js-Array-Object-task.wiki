@@ -1,8 +1,9 @@
-Students' Names and Hobbies Data
+ Students' Names and Hobbies Data
 
 Given an array of students:
 
-`let students = [
+
+let students = [
     {
         name: "Amna",
         hobbies: ["eating", "cooking"]
@@ -19,4 +20,4 @@ Given an array of students:
         name: "Hajra",
         hobbies: ["sleep", "reading"]
     }
-];`
+];
