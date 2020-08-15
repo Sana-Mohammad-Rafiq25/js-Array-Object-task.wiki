@@ -2,9 +2,9 @@
 ## Access Methods
 
 
-## Q1. How will you access the third position of the following array?
+ Q1. How will you access the third position of the following array?
 
-### let arr = [5, 10, 15]
+ let arr = [5, 10, 15]
 
 **Solution:-**
 
@@ -12,9 +12,9 @@
 
 
 
-## Q.2 How will you access the second element, degree from the following object?
+ Q.2 How will you access the second element, degree from the following object?
 
-###  let obj = { name: "Maimoona", degree: "MBBS" }
+  let obj = { name: "Maimoona", degree: "MBBS" }
 
 **Solution:-**
 
@@ -22,7 +22,7 @@
 
 
 
-## Q.3 How will you access all elements of the following array using loops?
+ Q.3 How will you access all elements of the following array using loops?
 
 ###  let arr = [1, 2, 3, 4, 5, 6, 7]
 
@@ -32,8 +32,7 @@
     console.log(arr[i]);
 }`
 
-
-## Q.4 How will you access all elements of the following object using loops?
+ Q.4 How will you access all elements of the following object using loops?
 
 ###  let obj = { name: "Maimoona", degree: "MBBS", age: 25 }
 
