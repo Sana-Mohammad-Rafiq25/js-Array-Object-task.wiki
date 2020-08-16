@@ -29,3 +29,22 @@ solution:-
     console.log('1.' + students[i].hobbies[0])
     console.log('2.' + students[i].hobbies[1])
  }
+
+
+Output:-
+
+ Hobbies of Amna
+ 1. eating
+ 2. cooking
+
+ Hobbies of Daniyal
+ 1. arts
+ 2. shopping
+
+ Hobbies of Fahad
+ 1. coding
+ 2. cooking
+
+ Hobbies of Hajra
+ 1. sleep
+ 2. reading
