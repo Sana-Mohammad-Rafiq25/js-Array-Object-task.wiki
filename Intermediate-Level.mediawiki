@@ -24,4 +24,8 @@ Q1. Print the following to the console:
 
 solution:-
 
-
+ for (i = 0; i < students.length; i++) {
+    console.log('Hobbies of ' + ' ' + students[i].name)
+    console.log('1.' + students[i].hobbies[0])
+    console.log('2.' + students[i].hobbies[1])
+ }
