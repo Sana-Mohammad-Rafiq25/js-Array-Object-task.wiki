@@ -20,3 +20,8 @@ Given an array of students:
          hobbies: ["sleep", "reading"]
       }  
   ];
+Q1. Print the following to the console:
+
+solution:-
+
+
