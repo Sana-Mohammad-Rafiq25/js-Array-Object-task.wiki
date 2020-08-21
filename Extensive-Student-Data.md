@@ -1,4 +1,7 @@
- let students = [
+ Give this array of students.
+```
+
+let students = [
                 {
                 name: "Amna",
                 gender: "f",
@@ -86,12 +89,14 @@
                 }
             ];
 
+```
+ 
 Q1.
 
 Solution:-
 
 
- ``````
+ ```
 for (i = 0; i < students.length; i++) {
     console.log('Name:' + ' ' + students[i].name)
     console.log('Gender:' + ' ' + students[i].gender)
@@ -99,7 +104,7 @@ for (i = 0; i < students.length; i++) {
     console.log('Score:' + ' ' + students[i].admissionTestScore + ' ' + 'marks')
     console.log('     ');
  }
-``````
+```
 
 
 Q2. Print names of female students only.
