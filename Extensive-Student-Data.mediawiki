@@ -102,3 +102,21 @@ Solution:-
  const genderIsMale = gender => gender === "m"
  const Male = students.filter(item => genderIsMale(item.gender))
  console.log(Male)
+
+
+Q4. Print names of students who have passed the admission test. Passing marks are 50.
+
+Solution:-
+
+Q6. Print address of each student in this format:
+
+     Amna's address:
+     Gulistan-e-Johar in Karachi, Pakistan
+
+
+Solution:-
+
+ for (i = 0; i < students.length; i++) {
+    console.log(students[i].name + " 's address")
+    console.log(students[i].address.ilaqa + ' ' + 'in' + ' ' + students[i].address.city + ', ' + students[i].address.country)
+ }
