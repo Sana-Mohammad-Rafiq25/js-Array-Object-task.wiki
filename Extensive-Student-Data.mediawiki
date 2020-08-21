@@ -93,3 +93,12 @@ Solution:-
  const genderIsFemale = gender => gender === "f"
  const Female = students.filter(item => genderIsFemale(item.gender))
  console.log(Female)
+
+
+Q3. Print names of male students only.
+
+Solution:-
+
+ const genderIsMale = gender => gender === "m"
+ const Male = students.filter(item => genderIsMale(item.gender))
+ console.log(Male)
