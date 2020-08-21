@@ -91,31 +91,37 @@ Q1.
 Solution:-
 
 
- for (i = 0; i < students.length; i++) {
+ ``````
+for (i = 0; i < students.length; i++) {
     console.log('Name:' + ' ' + students[i].name)
     console.log('Gender:' + ' ' + students[i].gender)
     console.log('City:' + ' ' + students[i].address.city)
     console.log('Score:' + ' ' + students[i].admissionTestScore + ' ' + 'marks')
     console.log('     ');
  }
+``````
 
 
 Q2. Print names of female students only.
 
 Solution:-
 
+```
  const genderIsFemale = gender => gender === "f"
  const Female = students.filter(item => genderIsFemale(item.gender))
  console.log(Female)
+```
 
 
 Q3. Print names of male students only.
 
 Solution:-
 
- const genderIsMale = gender => gender === "m"
+ ```
+const genderIsMale = gender => gender === "m"
  const Male = students.filter(item => genderIsMale(item.gender))
  console.log(Male)
+```
 
 
 Q4. Print names of students who have passed the admission test. Passing marks are 50.
@@ -130,7 +136,9 @@ Q6. Print address of each student in this format:
 
 Solution:-
 
- for (i = 0; i < students.length; i++) {
+ ```
+for (i = 0; i < students.length; i++) {
     console.log(students[i].name + " 's address")
     console.log(students[i].address.ilaqa + ' ' + 'in' + ' ' + students[i].address.city + ', ' + students[i].address.country)
  }
+```
