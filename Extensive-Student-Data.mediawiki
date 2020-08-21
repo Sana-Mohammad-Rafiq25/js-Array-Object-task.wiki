@@ -85,3 +85,11 @@
                 hasSchoolBefore: true
                 }
             ];
+
+Q2. Print names of female students only.
+
+Solution:-
+
+ const genderIsFemale = gender => gender === "f"
+ const Female = students.filter(item => genderIsFemale(item.gender))
+ console.log(Female)
