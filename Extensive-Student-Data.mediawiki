@@ -92,10 +92,10 @@ Solution:-
 
 
  for (i = 0; i < students.length; i++) {
-    console.log('name:' + ' ' + students[i].name)
-    console.log('gender:' + ' ' + students[i].gender)
-    console.log('city:' + ' ' + students[i].address.city)
-    console.log('score:' + ' ' + students[i].admissionTestScore + ' ' + 'marks')
+    console.log('Name:' + ' ' + students[i].name)
+    console.log('Gender:' + ' ' + students[i].gender)
+    console.log('City:' + ' ' + students[i].address.city)
+    console.log('Score:' + ' ' + students[i].admissionTestScore + ' ' + 'marks')
     console.log('     ');
  }
 
