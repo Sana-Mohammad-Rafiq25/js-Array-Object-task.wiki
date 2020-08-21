@@ -22,7 +22,7 @@
 
 **Solution:-**
 
-`console.log(obj.degree)`
+`console.log(obj['degree'])`
 
 
 
